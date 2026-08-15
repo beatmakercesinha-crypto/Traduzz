@@ -1,0 +1,10 @@
+{
+  "name": "Tradutor Instantâneo & Voz Offline",
+  "description": "Aplicativo de tradução instantânea em tempo real com voz offline, pacotes de idiomas para download, síntese de fala ajustável e histórico completo.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
